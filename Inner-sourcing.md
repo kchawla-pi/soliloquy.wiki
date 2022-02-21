@@ -28,3 +28,5 @@
 11. Frequent common need code refactoring, clear responsibility oif troubleshooting production problems.
 
 12. Gentle start.
+
+13. Autimate the boring stuff  -linting, formatting, etc.
