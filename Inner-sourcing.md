@@ -30,3 +30,5 @@
 12. Gentle start.
 
 13. Autimate the boring stuff  -linting, formatting, etc.
+
+14. Accepted packages must come with guarantees.
