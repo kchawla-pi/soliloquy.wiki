@@ -32,3 +32,5 @@
 13. Autimate the boring stuff  -linting, formatting, etc.
 
 14. Accepted packages must come with guarantees.
+
+15. Each team's contribution must be cited and acknowledged; considered into bonus and promotions, 20% of time made available to contributors if they have something to contribute, without fear of interference or rerpisal from the manager; contributors should get bonus, promotions etc for their contributions.
